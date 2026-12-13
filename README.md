@@ -29,7 +29,7 @@ A real-time chat application built with the MERN stack and Socket.io. Users can 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/astrolabscig/mern-chat.git
+git clone https://github.com/arcaenux/mern-chat.git
 cd mern-chat
 npm install
 npm install --prefix frontend
@@ -63,4 +63,4 @@ Set `NODE_ENV=production` and `CORS_ORIGIN=https://your-domain.com` in your host
 
 ## Author
 
-Joseph Afful · [LinkedIn](https://www.linkedin.com/in/joseph-boafo-afful-911171363/) · astrolabscig@gmail.com
+Joseph Afful · [LinkedIn](https://www.linkedin.com/in/joseph-boafo-afful-911171363/) · arcaenux@gmail.com
